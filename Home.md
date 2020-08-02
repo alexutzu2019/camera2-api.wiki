@@ -3,6 +3,7 @@ ZTE A2019G Pro
 Samsung Galaxy S8
 Manufacturer: samsung
 Device Model: SM-G950U
+===
             ae_lock_available: true
             awb_lock_available: true
             available_capabilities
@@ -307,7 +308,6 @@ Device Model: SM-G950U
                 7,
                 8,
                 0
-============================
             ae_lock_available: true
             awb_lock_available: true
             available_capabilities:
